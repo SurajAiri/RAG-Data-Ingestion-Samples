@@ -1,0 +1,6 @@
+Rapport détaillé sur les performances du système
+
+Le système a traité 1 200 requêtes en moins d'une heure.
+Coût total: 47€ (approximation, sans TVA incluse).
+La précision moyenne était de 89%.
+Problèmes détectés: aucun problème critique n'a été signalé.

@@ -1,0 +1,32 @@
+From: dev-team@company.com
+To: suraj@company.com
+Subject: Re: Re: Re: Chunking strategy for legal documents
+Date: Mon, 11 Nov 2024 16:42:00 +0530
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Suraj,
+
+Quick update: I tested semantic chunking on the 500-page contract corpus.
+Recall@5 went from 0.71 (fixed-size) to 0.79. Worth the extra 3x indexing
+time IMO.
+
+One issue: the semantic splitter from LlamaIndex splits on sentence
+boundaries but treats footnotes as separate sections. This is actually
+desirable for legal docs since footnote content is often irrelevant to the
+main clause.
+
+I'll push the config to main by EOD.
+
+— Arjun
+
+---
+
+On Mon, 11 Nov 2024 14:20:00 +0530, Suraj wrote:
+> Arjun, what chunking results did you get on the contracts?
+> I need numbers before the Thursday demo.
+
+---
+
+On Mon, 11 Nov 2024 10:05:00 +0530, Arjun wrote:
+> Running the eval now. Will have numbers in 2-3 hours.

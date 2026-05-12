@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Retrieval-Augmented Generation - Wikipedia</title>
+</head>
+<body>
+  <div id="content">
+    <h1>Retrieval-Augmented Generation</h1>
+    <p class="summary">
+      Retrieval-augmented generation (RAG) is an AI framework that combines
+      information retrieval with text generation. It was introduced by Lewis et al.
+      in 2020 as a method for knowledge-intensive NLP tasks.
+    </p>
+
+    <h2>Contents</h2>
+    <ol>
+      <li>Overview</li>
+      <li>Architecture</li>
+      <li>Variants</li>
+      <li>Applications</li>
+      <li>Limitations</li>
+    </ol>
+
+    <h2>Overview</h2>
+    <p>
+      Traditional large language models are parametric — all knowledge is stored
+      in model weights, fixed at training time. This creates two problems:
+      knowledge cutoffs and hallucination. RAG addresses both by retrieving
+      relevant documents at inference time and conditioning the generator on them.
+    </p>
+    <p>
+      The retriever component is typically a bi-encoder that produces dense vector
+      representations of queries and documents. Approximate nearest-neighbour search
+      over a vector index returns the top-k most relevant passages. These are then
+      concatenated with the original query and passed to the language model.
+    </p>
+
+    <h2>Architecture</h2>
+    <p>
+      A standard RAG pipeline consists of three components:
+    </p>
+    <ul>
+      <li><strong>Indexing pipeline</strong>: Documents are loaded, chunked,
+        embedded, and stored in a vector database.</li>
+      <li><strong>Retrieval component</strong>: Given a query, relevant chunks
+        are retrieved using semantic similarity.</li>
+      <li><strong>Generation component</strong>: A language model generates
+        an answer conditioned on retrieved context.</li>
+    </ul>
+    <p>
+      The quality of retrieved context directly determines the quality of
+      generated answers. A retriever that returns off-topic passages will
+      cause the model to hallucinate or produce irrelevant responses, even
+      if the model itself is capable.
+    </p>
+
+    <h2>Variants</h2>
+    <p>
+      Several variants have been proposed to address limitations of naive RAG.
+      Hybrid retrieval combines dense retrieval with sparse keyword search (BM25),
+      improving recall on queries with exact-match terms. Reranking adds a
+      cross-encoder stage that scores retrieved passages against the query more
+      accurately than bi-encoders. Corrective RAG (CRAG) adds a self-evaluation
+      step where the model assesses whether retrieved context is sufficient.
+    </p>
+
+    <h2>Applications</h2>
+    <p>
+      RAG has been applied to question answering over private document collections,
+      customer support automation, legal document analysis, medical literature
+      review, and code documentation systems. Enterprise deployments typically
+      combine RAG with access control to ensure retrieved content is scoped
+      to the querying user's permissions.
+    </p>
+
+    <h2>Limitations</h2>
+    <p>
+      RAG inherits limitations from both retrieval and generation. Retrieval
+      failures include vocabulary mismatch (user says "ML", document says
+      "machine learning"), chunking boundary artifacts, and stale index content.
+      Generation failures include hallucinating beyond retrieved context and
+      poor faithfulness when context is long. Evaluation of RAG systems
+      remains an active research area.
+    </p>
+
+    <h2>References</h2>
+    <ol>
+      <li>Lewis, P. et al. (2020). Retrieval-Augmented Generation for
+          Knowledge-Intensive NLP Tasks. NeurIPS 2020.</li>
+      <li>Gao, Y. et al. (2023). Retrieval-Augmented Generation for Large
+          Language Models: A Survey. arXiv:2312.10997.</li>
+      <li>Shi, W. et al. (2023). REPLUG: Retrieval-Augmented Language Model
+          Pre-Training. arXiv:2301.12652.</li>
+    </ol>
+  </div>
+</body>
+</html>

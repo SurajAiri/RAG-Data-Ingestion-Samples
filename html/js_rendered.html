@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Catalog — JS Rendered</title>
+</head>
+<body>
+  <!-- ⚠️  INGESTION TEST: All content is injected by JS.
+       Static scrapers will return an empty page.
+       A headless browser (Playwright/Selenium) is required. -->
+  <div id="app">Loading...</div>
+
+  <script>
+    // Simulate data that would normally come from an API call
+    const products = [
+      { id: 1, name: "VectorDB Pro", price: 299, description: "Managed vector database with hybrid search." },
+      { id: 2, name: "EmbedAPI",     price: 49,  description: "High-throughput embedding API, 1B tokens/day." },
+      { id: 3, name: "RerankEngine", price: 199, description: "Cross-encoder reranking service, sub-10ms." },
+    ];
+
+    const app = document.getElementById("app");
+    app.innerHTML = "";
+
+    const h1 = document.createElement("h1");
+    h1.textContent = "AI Infrastructure Products";
+    app.appendChild(h1);
+
+    products.forEach(p => {
+      const div = document.createElement("div");
+      div.innerHTML = `
+        <h2>${p.name}</h2>
+        <p>${p.description}</p>
+        <strong>$${p.price}/month</strong>
+        <hr>
+      `;
+      app.appendChild(div);
+    });
+  </script>
+</body>
+</html>

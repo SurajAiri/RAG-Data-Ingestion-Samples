@@ -1,0 +1,319 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5319
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 692 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 41.475 0 Td (Introduction to Neural Information Retrieval) Tj T* -41.475 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 671.6 cm
+Q
+q
+1 0 0 1 78 649.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL (Abstract) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 499.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 134 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose. The development of) Tj T* -0.074167 Tw (large language models has fundamentally altered how we approach natural language processing tasks.) Tj T* 0 Tw (These models, trained on vast corpora of text, demonstrate emergent capabilities that were not) Tj T* (explicitly programmed. The implications for data ingestion pipelines are significant: documents must be) Tj T* (parsed, chunked, and embedded with care to preserve semantic coherence. Failure to handle edge) Tj T* (cases\227such as multi-column layouts, scanned pages, or mixed encodings\227results in retrieval failures) Tj T* (that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 492.4 cm
+Q
+q
+1 0 0 1 78 470.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL (1. Background) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 260.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 194 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose. The development of) Tj T* -0.074167 Tw (large language models has fundamentally altered how we approach natural language processing tasks.) Tj T* 0 Tw (These models, trained on vast corpora of text, demonstrate emergent capabilities that were not) Tj T* (explicitly programmed. The implications for data ingestion pipelines are significant: documents must be) Tj T* (parsed, chunked, and embedded with care to preserve semantic coherence. Failure to handle edge) Tj T* (cases\227such as multi-column layouts, scanned pages, or mixed encodings\227results in retrieval failures) Tj T* (that are silent and difficult to diagnose. The development of large language models has fundamentally) Tj T* (altered how we approach natural language processing tasks. These models, trained on vast corpora of) Tj T* (text, demonstrate emergent capabilities that were not explicitly programmed. The implications for data) Tj T* (ingestion pipelines are significant: documents must be parsed, chunked, and embedded with care to) Tj T* (preserve semantic coherence. Failure to handle edge cases\227such as multi-column layouts, scanned) Tj T* (pages, or mixed encodings\227results in retrieval failures that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 253.2 cm
+Q
+q
+1 0 0 1 78 231.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL (2. Methodology) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 81.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 134 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose. The development of) Tj T* -0.074167 Tw (large language models has fundamentally altered how we approach natural language processing tasks.) Tj T* 0 Tw (These models, trained on vast corpora of text, demonstrate emergent capabilities that were not) Tj T* (explicitly programmed. The implications for data ingestion pipelines are significant: documents must be) Tj T* (parsed, chunked, and embedded with care to preserve semantic coherence. Failure to handle edge) Tj T* (cases\227such as multi-column layouts, scanned pages, or mixed encodings\227results in retrieval failures) Tj T* (that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+BT
+/F2-0 60 Tf
+72 TL
+ET
+0.85 0.85 0.85 rg
+0.85 0.85 0.85 RG
+0.707107 0.707107 -0.707107 0.707107 306 396 cm
+BT
+1 0 0 1 -223.32 0 Tm
+(CONFIDENTIAL) Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 4072
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 696 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (2.1 Data Collection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 618 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 588 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (2.2 Preprocessing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 510 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 502.8 cm
+Q
+q
+1 0 0 1 78 480.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL (3. Results) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 330.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 134 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose. The development of) Tj T* -0.074167 Tw (large language models has fundamentally altered how we approach natural language processing tasks.) Tj T* 0 Tw (These models, trained on vast corpora of text, demonstrate emergent capabilities that were not) Tj T* (explicitly programmed. The implications for data ingestion pipelines are significant: documents must be) Tj T* (parsed, chunked, and embedded with care to preserve semantic coherence. Failure to handle edge) Tj T* (cases\227such as multi-column layouts, scanned pages, or mixed encodings\227results in retrieval failures) Tj T* (that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 323.6 cm
+Q
+q
+1 0 0 1 78 301.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL (4. Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 223.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62 Tm /F1 10 Tf 12 TL (The development of large language models has fundamentally altered how we approach natural) Tj T* (language processing tasks. These models, trained on vast corpora of text, demonstrate emergent) Tj T* (capabilities that were not explicitly programmed. The implications for data ingestion pipelines are) Tj T* (significant: documents must be parsed, chunked, and embedded with care to preserve semantic) Tj T* (coherence. Failure to handle edge cases\227such as multi-column layouts, scanned pages, or mixed) Tj T* (encodings\227results in retrieval failures that are silent and difficult to diagnose.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+BT
+/F2-0 60 Tf
+72 TL
+ET
+0.85 0.85 0.85 rg
+0.85 0.85 0.85 RG
+0.707107 0.707107 -0.707107 0.707107 306 396 cm
+BT
+1 0 0 1 -223.32 0 Tm
+(CONFIDENTIAL) Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000120 00000 n 
+0000000169 00000 n 
+0000000414 00000 n 
+0000005785 00000 n 
+0000005892 00000 n 
+0000005999 00000 n 
+0000006111 00000 n 
+0000006223 00000 n 
+0000006470 00000 n 
+trailer
+<<
+/Size 12
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+10595
+%%EOF

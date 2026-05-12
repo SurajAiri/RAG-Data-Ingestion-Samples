@@ -1,0 +1,5 @@
+doc_id	title	url	word_count	language
+doc_001	Attention Is All You Need	arxiv.org/abs/1706.03762	8129	en
+doc_002	REALM: Retrieval-Augmented LM Pre-Training	arxiv.org/abs/2002.08909	9342	en
+doc_003	Dense Passage Retrieval	arxiv.org/abs/2004.04906	7801	en
+doc_004	Lost in the Middle	arxiv.org/abs/2307.03172	6543	en

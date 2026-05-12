@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+node_modules/
+
+# Keep data and artifacts — we accept most files for ingestion tests
+# (do not ignore data/, pdf/, html/, office/, edge_cases/, email/)

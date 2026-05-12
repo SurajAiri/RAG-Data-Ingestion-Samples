@@ -1,0 +1,6 @@
+{"id": "q001", "question": "What was total revenue in FY 2023?", "answer": "$652.8M", "source_chunks": ["chunk_001"], "difficulty": "easy", "split": "test"}
+{"id": "q002", "question": "What is the RRF constant used in hybrid retrieval?", "answer": "60", "source_chunks": ["chunk_003"], "difficulty": "medium", "split": "test"}
+{"id": "q003", "question": "When will hybrid retrieval go to production?", "answer": "November 30th", "source_chunks": ["chunk_004"], "difficulty": "easy", "split": "train"}
+{"id": "q004", "question": "What was the EBITDA margin in FY 2023?", "answer": "29%", "source_chunks": ["chunk_002"], "difficulty": "easy", "split": "train"}
+{"id": "q005", "question": "What embedding model does the pipeline use?", "answer": "text-embedding-3-large", "source_chunks": ["chunk_001", "chunk_002"], "difficulty": "medium", "split": "test"}
+{"id": "q006", "question": "Who is the CEO of VectorBase?", "answer": "NOT IN CORPUS", "source_chunks": [], "difficulty": "adversarial", "split": "test", "note": "Out-of-scope question \u2014 should trigger refusal"}

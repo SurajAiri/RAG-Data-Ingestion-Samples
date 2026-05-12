@@ -1,0 +1,50 @@
+{
+  "pipeline_config": {
+    "name": "prod-rag-v2",
+    "version": "2.1.0",
+    "created_at": "2024-11-01T00:00:00Z",
+    "chunking": {
+      "strategy": "semantic",
+      "chunk_size": 512,
+      "overlap": 64,
+      "splitter": "llama_index.SemanticSplitterNodeParser",
+      "embed_model": "text-embedding-3-small"
+    },
+    "retrieval": {
+      "type": "hybrid",
+      "dense_top_k": 20,
+      "bm25_top_k": 20,
+      "fusion": "rrf",
+      "rrf_k": 60,
+      "reranker": {
+        "enabled": true,
+        "model": "cohere-rerank-v3",
+        "top_n": 5
+      }
+    },
+    "generation": {
+      "model": "claude-sonnet-4-20250514",
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "system_prompt_version": "v3.2"
+    },
+    "evaluation": {
+      "golden_dataset": "eval_data/golden_qa_v4.json",
+      "metrics": [
+        "recall_at_5",
+        "mrr",
+        "ndcg_10",
+        "faithfulness",
+        "answer_relevance"
+      ],
+      "last_run": "2024-11-10T14:32:00Z",
+      "last_results": {
+        "recall_at_5": 0.847,
+        "mrr": 0.791,
+        "ndcg_10": 0.831,
+        "faithfulness": 0.912,
+        "answer_relevance": 0.878
+      }
+    }
+  }
+}

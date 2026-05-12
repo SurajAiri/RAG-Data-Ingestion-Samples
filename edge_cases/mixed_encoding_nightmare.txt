@@ -1,0 +1,12 @@
+This document contains mixed encoding signals.
+Some sections were authored in different locales.
+
+Section A (US English):
+The model achieved 94.3% accuracy on the test set.
+
+Section B (French — Latin-1 chars as UTF-8):
+Précision: 94,3% — résultats très satisfaisants.
+
+Section C (symbols):
+Cost per query: €0.031 · Latency: ≤50ms · Throughput: ≥50k RPS
+Math: α=0.01, β=0.99, σ²=0.042

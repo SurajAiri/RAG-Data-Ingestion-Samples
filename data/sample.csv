@@ -1,0 +1,5 @@
+chunk_id,source,page,section,content,token_count,embedding_model,created_at
+chunk_001,annual_report_2023.pdf,1,Executive Summary,Revenue grew 24% YoY to $652M driven by enterprise expansion.,14,text-embedding-3-large,2024-11-01
+chunk_002,annual_report_2023.pdf,1,Executive Summary,EBITDA margin improved to 29% from 26% in the prior year.,13,text-embedding-3-large,2024-11-01
+chunk_003,product_spec_v2.docx,2,Architecture,The serving layer performs ANN retrieval using HNSW with ef=200.,15,text-embedding-3-large,2024-11-01
+chunk_004,meeting_notes_q4.txt,1,Action Items,Deploy hybrid retrieval to production by November 30th.,10,text-embedding-3-large,2024-11-01
